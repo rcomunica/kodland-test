@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PopIt</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="nav">
+      <div class="nav__logo">
+        <span class="nav__title">PopIt's</span>
+      </div>
+
+      <!-- Botón hamburguesa -->
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        ☰
+      </button>
+
+      <div class="nav__links" id="navMenu">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#" class="nav__link">Inicio</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Tienda</a></li>
+          <li class="nav__item"><a href="#" class="nav__link">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="main">
+      <section class="hero__section">
+        <div class="hero__container">
+          <h1 class="hero__title">POP IT!</h1>
+          <p class="hero__subtitle">
+            Mejor juguete antiestrés - Endless <br />¡Plástico de burbujas!
+          </p>
+          <button class="hero__button">Conoce más...</button>
+        </div>
+      </section>
+      <section class="about__section">
+        <div class="about__container">
+          <h2 class="about__title">¿Que es un Pop it?</h2>
+          <p class="about__description">
+            Pop se traduce literalmente como "pop". Este es un juego infantil,
+            cuyo proceso puede compararse con el estallido del plástico de
+            burbujas. Pero a diferencia del cine, el pop it puede ser
+            Presionando con sensaciones y sonidos característicos "sin fin":
+            docenas de burbujas de silicona simplemente se les expulsa en la
+            dirección contraria.
+          </p>
+        </div>
+      </section>
+      <section class="product__section">
+        <div class="product__container">
+          <h2 class="product__title">¡Elige tu Pop-It!</h2>
+          <div class="product__grid">
+            <div class="product__item">
+              <img src="./images/square.png" class="product__image" alt="" />
+              <h3 class="product__title">Cuadrado multicolor</h3>
+              <button class="product__button">Comprar</button>
+            </div>
+            <div class="product__item">
+              <img src="./images/amongus.png" class="product__image" alt="" />
+              <h3 class="product__title">AmongUs</h3>
+              <button class="product__button">Comprar</button>
+            </div>
+            <div class="product__item">
+              <img src="./images/round.png" class="product__image" alt="" />
+              <h3 class="product__title">Circulo multicolor</h3>
+              <button class="product__button">Comprar</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="rules__section">
+        <div class="rules__container">
+          <div class="rules__text-container">
+            <h2 class="rules__title">Reglas del juego</h2>
+            <ol class="rules__list">
+              <li class="rules__item">
+                El juego comienza con un número determinado de burbujas.
+              </li>
+              <li class="rules__item">
+                Los jugadores se turnan para presionar una o más burbujas.
+              </li>
+              <li class="rules__item">
+                El objetivo es evitar ser el jugador que presione la última
+                burbuja.
+              </li>
+              <li class="rules__item">
+                El jugador que presiona la última burbuja pierde el juego.
+              </li>
+            </ol>
+          </div>
+          <div class="rules__image-container">
+            <img class="rules__image" src="./images/photo.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container">
+        <p class="footer__text">PopIt's</p>
+        <div class="footer__links">
+          <a href="">Metodos de pago</a>
+          <a href="">Entrega</a>
+          <a href="">Acerca de</a>
+          <a href="">Contactos</a>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.getElementById("navToggle");
+      const menu = document.getElementById("navMenu");
+
+      toggle.addEventListener("click", () => {
+        menu.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
